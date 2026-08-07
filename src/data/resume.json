@@ -1,0 +1,90 @@
+{
+  "personal": {
+    "name": "Daksh Bhavsar",
+    "title": "DevOps Engineer | AWS Cloud | Kubernetes (EKS) | Terraform | CI/CD (Jenkins, GitHub Actions) | DevSecOps",
+    "location": "Ahmedabad, Gujarat, India",
+    "contact": {
+      "email": "mr.dakshbhavsar@gmail.com",
+      "linkedin": "www.linkedin.com/in/bhavsardaksh-devops"
+    },
+    "summary": "Hi, I'm a DevOps Engineer at CodeTrade India Pvt. Ltd., focused on building stable, automated, and production-grade cloud systems. I strongly believe that consistency beats intensity. Reliable systems are built through discipline, strong fundamentals, and continuous improvement, not shortcuts.",
+    "whatIWorkOn": [
+      "Building resilient CI/CD pipelines that perform under pressure using Jenkins, GitHub Actions, and AWS CodePipeline",
+      "Automating repetitive workflows to reduce manual errors and improve deployment reliability",
+      "Designing scalable AWS cloud infrastructure using Terraform, Docker, Kubernetes (EKS), and IAM"
+    ],
+    "closing": "Still learning. Still building. Focused on long-term impact. Open to remote opportunities worldwide. Let's Connect: If you're building systems that need automation, reliability, and speed, I can help deliver that from day one. DM me or email me anytime."
+  },
+  "experience": [
+    {
+      "company": "CodeTrade India Pvt. Ltd.",
+      "role": "DevOps Engineer",
+      "duration": "May 2025 - Present (11 months)",
+      "location": "Ahmedabad, Gujarat, India",
+      "highlights": [
+        "Building resilient CI/CD pipelines that perform under pressure using Jenkins, GitHub Actions, and AWS CodePipeline",
+        "Automating repetitive workflows to reduce manual errors and improve deployment reliability",
+        "Designing scalable AWS cloud infrastructure using Terraform, Docker, Kubernetes (EKS), and IAM"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "SAL COLLEGE OF ENGINEERING (113)",
+      "degree": "Bachelor of Engineering, Computer Engineering",
+      "duration": "(April 2023 - June 2026)"
+    },
+    {
+      "institution": "Government Polytechnic Ahmedabad",
+      "degree": "Diploma of Education, Electrical, Electronics and Communications Engineering",
+      "duration": ""
+    }
+  ],
+  "skills": [
+    "AWS",
+    "Kubernetes (EKS)",
+    "Jenkins",
+    "Terraform",
+    "Docker",
+    "GitHub Actions",
+    "DevSecOps",
+    "IAM"
+  ],
+  "languages": [
+    {
+      "language": "Hindi",
+      "proficiency": "Full Professional"
+    },
+    {
+      "language": "English",
+      "proficiency": "Full Professional"
+    },
+    {
+      "language": "Gujarati",
+      "proficiency": "Full Professional"
+    }
+  ],
+  "certifications": [
+    "Devops Techlab Certificate",
+    "Jenkins Training Certificate",
+    "Certified Kubernetes Administration",
+    "Redhat Certified Engineer",
+    "Docker Container",
+    "AWS Certified solution Architect"
+  ],
+  "awards": [
+    {
+      "title": "Core Stability Award",
+      "description": "Recognizing consistent delivery, reliability, and ownership in production environments.",
+      "issuer": "CodeTrade India Pvt. Ltd."
+    },
+    {
+      "title": "GDG on Campus Solution Challenge",
+      "description": "Participated in the hackathon by submitting an innovative idea and joining a community of changemakers harnessing the power of AI.",
+      "issuer": "Google Developer Groups On Campus"
+    }
+  ],
+  "extra": [
+    "Grateful for the mentors, teammates, and real-world challenges at CodeTrade that continue to shape my engineering mindset."
+  ]
+}
