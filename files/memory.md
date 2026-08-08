@@ -56,6 +56,7 @@
 
 | 2026-08-08 | Site-Wide SectionBackground Component Standardization | Extracted the theme-aware grid/dot background pattern into a shared `<SectionBackground />` component (`src/components/SectionBackground.tsx`), applied it across all homepage sections (`Hero`, `About`, `StatsBar`, `Experience`, `Projects`, `Achievements`, `StackFocus`, `EducationAndSkills`, `ContactCTA`, `LetsConnectSpacer`, `Footer`), unifying page texture while preserving WCAG AA text and card contrast. |
 | 2026-08-08 | Site-Wide Contact Link Update & Vercel Production Deployment | Replaced all placeholder contact links with real values across codebase: Email (`bhavsardaksh07@gmail.com`), LinkedIn (`https://www.linkedin.com/in/bhavsar-daksh-devops/`), and GitHub (`https://github.com/Daksh-2211`). Touched files: `Footer.tsx`, `ContactCTA.tsx`, `About.tsx`, `resume.json`. Verified with `npm run lint` and `npx tsc --noEmit`. Committed (`37e7da4`), pushed to `origin/main`, and deployed to Vercel production: `https://daksh-portfolio-coral.vercel.app`. |
+| 2026-08-08 | Profile Headshot Favicon Asset Generation & App Router Wiring | Installed `sharp`, created `scripts/generate-favicons.mjs` to tightly crop face from `public/images/profile.jpg` (crop region: 520x520 at left=140, top=42). Generated full favicon asset suite (`favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `android-chrome-192x192.png`, `android-chrome-512x512.png`, `site.webmanifest`). Placed in both `public/` and `src/app/` for Next.js App Router auto-detection (`src/app/icon.png`, `src/app/apple-icon.png`, `src/app/favicon.ico`), and updated `metadata.icons` & `metadata.manifest` in `src/app/layout.tsx`. |
 
 
 
@@ -82,6 +83,7 @@
 10. [x] Build 3-column Footer (`src/components/sections/Footer.tsx`) with giant wordmark & live IST clock, and integrate `next-themes` dark/light mode toggle in Navbar
 11. [x] Recreate missing dedicated spacer section `LetsConnectSpacer.tsx` (~340px, top L-brackets, static centered LET'S CONNECT pill) between ContactCTA and Footer
 12. [x] Replace placeholder contact links (email, LinkedIn, GitHub) across `Footer.tsx`, `ContactCTA.tsx`, `About.tsx`, `resume.json`, commit, push to git (`37e7da4`), and deploy to Vercel production (`https://daksh-portfolio-coral.vercel.app`)
+13. [x] Replace default favicon with face-cropped profile headshot photo (`scripts/generate-favicons.mjs`), generate PNG/ICO/manifest assets, wire Next.js App Router metadata, commit (`db30a47`), push to git, and deploy to Vercel production
 
 ## How the Agent Should Use This File
 - Read `PRD.md` → what to build
