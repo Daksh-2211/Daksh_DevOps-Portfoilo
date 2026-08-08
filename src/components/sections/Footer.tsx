@@ -61,10 +61,10 @@ export default function Footer() {
                 </span>
 
                 <a
-                  href="mailto:bhavsardaksh03@gmail.com"
+                  href="mailto:bhavsardaksh07@gmail.com"
                   className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-foreground hover:text-[#ff6b4a] transition-colors duration-200 block truncate leading-snug"
                 >
-                  bhavsardaksh03@gmail.com
+                  bhavsardaksh07@gmail.com
                 </a>
               </div>
 
@@ -116,7 +116,7 @@ export default function Footer() {
               {/* Compact Icon Buttons (32px / w-8 h-8) */}
               <div className="flex items-center gap-2 mb-3">
                 <a
-                  href="https://linkedin.com/in/dakshbhavsar"
+                  href="https://www.linkedin.com/in/bhavsar-daksh-devops/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn Profile"
@@ -126,7 +126,7 @@ export default function Footer() {
                 </a>
 
                 <a
-                  href="https://github.com/dakshbhavsar"
+                  href="https://github.com/Daksh-2211"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub Profile"

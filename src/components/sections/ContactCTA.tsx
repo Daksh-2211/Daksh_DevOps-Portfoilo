@@ -46,7 +46,7 @@ export default function ContactCTA() {
           <div className="pt-4 flex flex-wrap items-center justify-center gap-6 sm:gap-8">
             {/* Primary Filled Button */}
             <a
-              href="mailto:bhavsardaksh03@gmail.com"
+              href="mailto:bhavsardaksh07@gmail.com"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#ff6b4a] hover:bg-[#ff5a36] text-white font-mono text-sm font-bold shadow-lg shadow-[#ff6b4a]/20 transition-all duration-200 hover:scale-105 cursor-pointer"
             >
               <span>Email me</span>
@@ -55,7 +55,7 @@ export default function ContactCTA() {
 
             {/* Plain Text Link 1: LinkedIn */}
             <a
-              href="https://linkedin.com/in/dakshbhavsar"
+              href="https://www.linkedin.com/in/bhavsar-daksh-devops/"
               target="_blank"
               rel="noopener noreferrer"
               className="font-mono text-sm text-muted-foreground hover:text-foreground transition-colors underline-offset-4 hover:underline inline-flex items-center gap-1.5 py-2 cursor-pointer"

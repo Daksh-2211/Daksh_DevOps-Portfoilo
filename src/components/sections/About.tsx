@@ -83,7 +83,7 @@ export default function About() {
             {/* Social / Contact Link Chips */}
             <div className="pt-4 flex flex-wrap gap-3">
               <a
-                href="https://github.com/dakshbhavsar"
+                href="https://github.com/Daksh-2211"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] hover:border-white/30 text-foreground font-medium text-xs sm:text-sm transition-all duration-200 group"
@@ -94,7 +94,7 @@ export default function About() {
               </a>
 
               <a
-                href="https://linkedin.com/in/dakshbhavsar"
+                href="https://www.linkedin.com/in/bhavsar-daksh-devops/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] hover:border-white/30 text-foreground font-medium text-xs sm:text-sm transition-all duration-200 group"
@@ -105,7 +105,7 @@ export default function About() {
               </a>
 
               <a
-                href="mailto:bhavsardaksh03@gmail.com"
+                href="mailto:bhavsardaksh07@gmail.com"
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-primary/40 bg-primary/10 hover:bg-primary/20 hover:border-primary/60 text-primary font-medium text-xs sm:text-sm transition-all duration-200"
               >
                 <Mail className="w-4 h-4" />
