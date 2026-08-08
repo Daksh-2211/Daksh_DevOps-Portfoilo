@@ -55,6 +55,7 @@
 
 
 | 2026-08-08 | Site-Wide SectionBackground Component Standardization | Extracted the theme-aware grid/dot background pattern into a shared `<SectionBackground />` component (`src/components/SectionBackground.tsx`), applied it across all homepage sections (`Hero`, `About`, `StatsBar`, `Experience`, `Projects`, `Achievements`, `StackFocus`, `EducationAndSkills`, `ContactCTA`, `LetsConnectSpacer`, `Footer`), unifying page texture while preserving WCAG AA text and card contrast. |
+| 2026-08-08 | Site-Wide Contact Link Update & Vercel Production Deployment | Replaced all placeholder contact links with real values across codebase: Email (`bhavsardaksh07@gmail.com`), LinkedIn (`https://www.linkedin.com/in/bhavsar-daksh-devops/`), and GitHub (`https://github.com/Daksh-2211`). Touched files: `Footer.tsx`, `ContactCTA.tsx`, `About.tsx`, `resume.json`. Verified with `npm run lint` and `npx tsc --noEmit`. Committed (`37e7da4`), pushed to `origin/main`, and deployed to Vercel production: `https://daksh-portfolio-coral.vercel.app`. |
 
 
 
@@ -80,6 +81,7 @@
 9. [x] Build About section (`src/components/sections/About.tsx`) and Contact CTA section (`src/components/sections/ContactCTA.tsx`) with 4-corner bracket frame and action buttons
 10. [x] Build 3-column Footer (`src/components/sections/Footer.tsx`) with giant wordmark & live IST clock, and integrate `next-themes` dark/light mode toggle in Navbar
 11. [x] Recreate missing dedicated spacer section `LetsConnectSpacer.tsx` (~340px, top L-brackets, static centered LET'S CONNECT pill) between ContactCTA and Footer
+12. [x] Replace placeholder contact links (email, LinkedIn, GitHub) across `Footer.tsx`, `ContactCTA.tsx`, `About.tsx`, `resume.json`, commit, push to git (`37e7da4`), and deploy to Vercel production (`https://daksh-portfolio-coral.vercel.app`)
 
 ## How the Agent Should Use This File
 - Read `PRD.md` → what to build
