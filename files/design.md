@@ -44,3 +44,12 @@ Minimal, dark-first developer aesthetic. Terminal/DevOps-inspired accents (monos
 
 ## 8. Dark/Light Mode
 Dark-first; optional light theme toggle via `next-themes` if added.
+
+## 9. Systemic Spacing & Typography Scale (Strict Standards)
+- **Section Vertical Padding:** `py-16 sm:py-20 lg:py-24` across all main sections (`About`, `Experience`, `Projects`, `Achievements`, `StackFocus`, `EducationAndSkills`, `ContactCTA`, `Footer`).
+- **Section H2 Headings:** `text-3xl md:text-5xl font-bold tracking-tight`
+- **Section Mono Index Labels:** `font-mono text-xs uppercase tracking-widest text-primary/80 mb-3 block`
+- **Section Subtext / Secondary Text:** `text-sm sm:text-base text-muted-foreground leading-relaxed`
+- **Card Internal Padding:** `p-4 sm:p-5` (or `p-6` for large containers)
+- **Divider Spacing:** Unnecessary standalone `py-12` vertical spacing wrappers removed; clean `py-4` or transparent borders used between sections.
+

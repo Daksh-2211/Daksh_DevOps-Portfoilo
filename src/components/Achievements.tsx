@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Award, Trophy, Star } from "lucide-react";
 import resumeData from "../data/resume.json";
+import SectionBackground from "@/components/SectionBackground";
 
 interface AwardItem {
   title: string;
@@ -21,7 +22,9 @@ export default function Achievements() {
   };
 
   return (
-    <section className="py-24 relative z-10 bg-muted/30">
+    <section id="achievements" className="py-20 lg:py-24 relative z-10 bg-background/50 overflow-hidden scroll-mt-28">
+      {/* Background Grid Pattern */}
+      <SectionBackground />
       <div className="max-w-5xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -30,6 +33,9 @@ export default function Achievements() {
           transition={{ duration: 0.6 }}
           className="mb-16 text-center"
         >
+          <span className="font-mono text-xs uppercase tracking-widest text-primary/80 mb-3 block">
+            INDEX 05 — ACHIEVEMENTS
+          </span>
           <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-4 inline-flex items-center justify-center gap-4">
             <Trophy className="w-8 h-8 text-yellow-500" />
             Achievements & Impact
@@ -86,7 +92,7 @@ export default function Achievements() {
                   <Star className="w-8 h-8" />
                 </div>
                 <p className="text-sm font-medium leading-relaxed italic text-foreground/90">
-                  "{item}"
+                  &quot;{item}&quot;
                 </p>
               </div>
             </motion.div>

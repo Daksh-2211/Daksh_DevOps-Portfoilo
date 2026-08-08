@@ -3,13 +3,22 @@
 import { motion } from "framer-motion";
 import { GraduationCap, Code2, Globe } from "lucide-react";
 import resumeData from "../data/resume.json";
+import SectionBackground from "@/components/SectionBackground";
 
 export default function EducationAndSkills() {
   const { education, skills, languages } = resumeData;
 
   return (
-    <section className="py-24 relative z-10 bg-background/50">
-      <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-12">
+    <section id="education-skills" className="py-20 lg:py-24 relative z-10 bg-background/50 overflow-hidden scroll-mt-28">
+      {/* Background Grid Pattern */}
+      <SectionBackground />
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="mb-12 text-center sm:text-left">
+          <span className="font-mono text-xs uppercase tracking-widest text-primary/80 mb-3 block">
+            INDEX 07 — EDUCATION &amp; SKILLS
+          </span>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-12">
         
         {/* Education Column */}
         <motion.div
@@ -20,7 +29,7 @@ export default function EducationAndSkills() {
           className="flex flex-col h-full"
         >
           <div className="mb-12">
-            <h2 className="text-3xl font-bold tracking-tight mb-4 inline-flex items-center gap-4">
+            <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-4 inline-flex items-center gap-4">
               <span className="p-3 bg-primary/10 rounded-xl text-primary"><GraduationCap className="w-6 h-6" /></span>
               Education
             </h2>
@@ -126,6 +135,7 @@ export default function EducationAndSkills() {
           </div>
         </motion.div>
       </div>
-    </section>
+    </div>
+  </section>
   );
 }

@@ -3,12 +3,15 @@
 import { motion } from "framer-motion";
 import { Briefcase, Calendar, MapPin, CheckCircle2 } from "lucide-react";
 import resumeData from "../data/resume.json";
+import SectionBackground from "@/components/SectionBackground";
 
 export default function Experience() {
   const experiences = resumeData.experience;
 
   return (
-    <section id="experience" className="py-24 relative z-10">
+    <section id="experience" className="py-20 lg:py-24 relative z-10 bg-background/50 overflow-hidden scroll-mt-28">
+      {/* Background Grid Pattern */}
+      <SectionBackground />
       <div className="max-w-4xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -17,6 +20,9 @@ export default function Experience() {
           transition={{ duration: 0.6 }}
           className="mb-16"
         >
+          <span className="font-mono text-xs uppercase tracking-widest text-primary/80 mb-3 block">
+            INDEX 03 — EXPERIENCE
+          </span>
           <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-4 inline-flex items-center gap-4">
             <Briefcase className="w-8 h-8 text-primary" />
             Experience

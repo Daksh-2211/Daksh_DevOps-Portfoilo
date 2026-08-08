@@ -17,6 +17,10 @@
 
   --color-border: var(--border);
 
+  --color-accent-orange: var(--accent-orange);
+  --color-accent-green: var(--accent-green);
+  --color-accent-blue: var(--accent-blue);
+
   /* Animation Utilities */
   --animate-fade-in-up: fade-in-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   --animate-fade-in: fade-in 0.4s ease-out forwards;
@@ -24,23 +28,29 @@
 
 @layer base {
   :root {
-    --background: #ffffff;
-    --foreground: #09090b;
-    --primary: #18181b;
-    --primary-foreground: #fafafa;
-    --muted: #f4f4f5;
-    --muted-foreground: #71717a;
-    --border: #e4e4e7;
+    --background: #f8fafc;
+    --foreground: #090d14;
+    --primary: #10b981;
+    --primary-foreground: #ffffff;
+    --muted: #f1f5f9;
+    --muted-foreground: #64748b;
+    --border: #e2e8f0;
+    --accent-orange: #ff6b4a;
+    --accent-green: #10b981;
+    --accent-blue: #3b82f6;
   }
   
   .dark {
-    --background: #09090b;
-    --foreground: #fafafa;
-    --primary: #fafafa;
-    --primary-foreground: #18181b;
-    --muted: #27272a;
-    --muted-foreground: #a1a1aa;
-    --border: #27272a;
+    --background: #090d14;
+    --foreground: #f8fafc;
+    --primary: #10b981;
+    --primary-foreground: #090d14;
+    --muted: #1e293b;
+    --muted-foreground: #94a3b8;
+    --border: #1e293b;
+    --accent-orange: #ff6b4a;
+    --accent-green: #10b981;
+    --accent-blue: #60a5fa;
   }
 }
 
@@ -49,7 +59,7 @@
     @apply border-[color:var(--border)];
   }
   body {
-    @apply bg-[color:var(--background)] text-[color:var(--foreground)];
+    @apply bg-[color:var(--background)] text-[color:var(--foreground)] transition-colors duration-300;
     /* Custom Scrollbar */
     *::-webkit-scrollbar {
       width: 10px;

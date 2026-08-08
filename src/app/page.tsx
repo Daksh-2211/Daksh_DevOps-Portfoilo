@@ -3,10 +3,18 @@
 import { useState } from "react";
 import AnimatedBackground from "@/components/AnimatedBackground";
 import Loader from "@/components/Loader";
+import Navbar from "@/components/sections/Navbar";
 import Hero from "@/components/Hero";
+import About from "@/components/sections/About";
+import StatsBar from "@/components/sections/StatsBar";
+import Projects from "@/components/sections/Projects";
 import Experience from "@/components/Experience";
 import Achievements from "@/components/Achievements";
+import StackFocus from "@/components/sections/StackFocus";
 import EducationAndSkills from "@/components/EducationAndSkills";
+import ContactCTA from "@/components/sections/ContactCTA";
+import LetsConnectSpacer from "@/components/sections/LetsConnectSpacer";
+import Footer from "@/components/sections/Footer";
 import { motion, useScroll, useSpring } from "framer-motion";
 
 export default function Home() {
@@ -26,6 +34,9 @@ export default function Home() {
       {/* Global Animated Background */}
       <AnimatedBackground />
 
+      {/* Editorial Navigation Bar */}
+      <Navbar />
+
       {/* Progress Bar (Sticky) */}
       <motion.div
         className="fixed top-0 left-0 right-0 h-1 bg-primary origin-left z-50 rounded-r-full"
@@ -34,29 +45,38 @@ export default function Home() {
 
       {/* Content wrapper */}
       <div className={`transition-opacity duration-1000 ${loadingComplete ? "opacity-100" : "opacity-0"}`}>
+        {/* Index 01 — Hero */}
         <Hero />
-        
-        {/* Decorative Divider */}
-        <div className="w-full flex justify-center py-12 relative z-10">
-          <div className="w-px h-24 bg-gradient-to-b from-transparent via-border to-transparent" />
-        </div>
 
+        {/* Index 02 — About / Profile */}
+        <About />
+        
+        {/* Stats Bar */}
+        <StatsBar />
+
+        {/* Index 03 — Experience */}
         <Experience />
-        <Achievements />
-        
-        {/* Decorative Divider */}
-        <div className="w-full flex justify-center py-12 relative z-10 bg-muted/30">
-          <div className="w-px h-24 bg-gradient-to-b from-transparent via-border to-transparent" />
-        </div>
 
+        {/* Index 04 — Recent Builds / Projects Showcase */}
+        <Projects />
+
+        {/* Index 05 — Achievements */}
+        <Achievements />
+
+        {/* Index 06 — Stack & Focus Showcase */}
+        <StackFocus />
+
+        {/* Index 07 — Education & Skills */}
         <EducationAndSkills />
 
-        {/* Footer */}
-        <footer className="py-12 text-center text-muted-foreground relative z-10 bg-background/50 backdrop-blur-md border-t border-border">
-          <p className="text-sm">
-            © {new Date().getFullYear()} Daksh Bhavsar. All rights reserved.
-          </p>
-        </footer>
+        {/* Index 08 — Contact CTA */}
+        <ContactCTA />
+
+        {/* Dedicated Spacer Section (~300-350px) with Top Corner Brackets & Inline "LET'S CONNECT" Pill */}
+        <LetsConnectSpacer />
+
+        {/* 3-Column Editorial Footer with Giant Wordmark */}
+        <Footer />
       </div>
     </main>
   );
