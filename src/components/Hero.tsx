@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { ChevronDown, Download } from "lucide-react";
 import resumeData from "../data/resume.json";
@@ -7,6 +8,26 @@ import SectionBackground from "@/components/SectionBackground";
 
 export default function Hero() {
   const { name, title, summary } = resumeData.personal;
+  const [typedTitle, setTypedTitle] = useState("");
+  const [isTypingDone, setIsTypingDone] = useState(false);
+
+  useEffect(() => {
+    let index = 0;
+    const startDelay = setTimeout(() => {
+      const interval = setInterval(() => {
+        if (index <= title.length) {
+          setTypedTitle(title.slice(0, index));
+          index++;
+        } else {
+          setIsTypingDone(true);
+          clearInterval(interval);
+        }
+      }, 35);
+      return () => clearInterval(interval);
+    }, 400);
+
+    return () => clearTimeout(startDelay);
+  }, [title]);
 
   const scrollToExperience = () => {
     document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" });
@@ -49,14 +70,20 @@ export default function Hero() {
           {name}
         </motion.h1>
 
-        {/* Sub-heading / Role Specs */}
+        {/* Sub-heading / Role Specs with Terminal Typewriter Animation */}
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4 }}
-          className="text-lg sm:text-xl md:text-2xl font-medium text-muted-foreground mb-6 max-w-3xl mx-auto leading-snug"
+          className="text-lg sm:text-xl md:text-2xl font-mono font-medium text-foreground/90 mb-6 max-w-3xl mx-auto leading-relaxed min-h-[3rem] sm:min-h-[2.5rem] flex items-center justify-center flex-wrap gap-x-1"
         >
-          {title}
+          <span className="text-primary font-bold mr-1">&gt;</span>
+          <span>{typedTitle}</span>
+          <span
+            className={`inline-block w-2.5 h-5 sm:w-3 sm:h-6 bg-primary ml-1 align-middle ${
+              isTypingDone ? "animate-pulse" : "opacity-100"
+            }`}
+          />
         </motion.h2>
 
         {/* Summary Intro Paragraph */}
@@ -85,8 +112,8 @@ export default function Hero() {
           </button>
 
           <a
-            href="/Daksh_Resume.pdf"
-            download
+            href="/Daksh_Bhavsar_Master_DevOps_Resume.pdf"
+            download="Daksh_Bhavsar_Master_DevOps_Resume.pdf"
             className="flex items-center gap-2 px-8 py-4 text-foreground bg-background border border-border rounded-full hover:bg-accent hover:text-accent-foreground transition-all hover:scale-105 active:scale-95 shadow-sm font-medium w-full sm:w-auto justify-center cursor-pointer"
           >
             <Download className="w-4 h-4" />

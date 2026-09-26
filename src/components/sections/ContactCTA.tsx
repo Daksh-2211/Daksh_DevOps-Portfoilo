@@ -66,10 +66,10 @@ export default function ContactCTA() {
 
             {/* Plain Text Link 2: Download résumé */}
             <a
-              href="/Daksh_Resume.pdf"
+              href="/Daksh_Bhavsar_Master_DevOps_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              download
+              download="Daksh_Bhavsar_Master_DevOps_Resume.pdf"
               className="font-mono text-sm text-muted-foreground hover:text-foreground transition-colors underline-offset-4 hover:underline inline-flex items-center gap-1.5 py-2 cursor-pointer"
             >
               <Download className="w-4 h-4 text-muted-foreground" />
