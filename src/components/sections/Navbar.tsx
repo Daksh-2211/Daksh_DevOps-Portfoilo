@@ -8,6 +8,7 @@ import { Globe } from "lucide-react";
 const NAV_ITEMS = [
   { name: "Work", href: "#projects" },
   { name: "About", href: "#about" },
+  { name: "Architecture", href: "#stack-focus" },
   { name: "Resume", href: "#education-skills" },
   { name: "Contact", href: "#contact" },
 ];
