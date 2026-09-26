@@ -112,8 +112,8 @@ export default function Hero() {
           </button>
 
           <a
-            href="/Daksh_Bhavsar_Master_DevOps_Resume.pdf"
-            download="Daksh_Bhavsar_Master_DevOps_Resume.pdf"
+            href="/Daksh_Bhavsar_DevOps_Master_Resume.pdf"
+            download="Daksh_Bhavsar_DevOps_Master_Resume.pdf"
             className="flex items-center gap-2 px-8 py-4 text-foreground bg-background border border-border rounded-full hover:bg-accent hover:text-accent-foreground transition-all hover:scale-105 active:scale-95 shadow-sm font-medium w-full sm:w-auto justify-center cursor-pointer"
           >
             <Download className="w-4 h-4" />
